@@ -1,0 +1,54 @@
+body {
+  margin: 0;
+  font-family: Arial;
+  background: #0f172a;
+  color: white;
+  text-align: center;
+}
+
+/* Welcome Screen */
+#welcome-screen {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+#enter-btn {
+  padding: 15px 30px;
+  font-size: 20px;
+  background: #38bdf8;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+#enter-btn:hover {
+  transform: scale(1.1);
+  background: #0ea5e9;
+}
+
+/* Hide content */
+.hidden {
+  display: none;
+}
+
+/* Image animation */
+.image-container {
+  margin-top: 30px;
+  perspective: 1000px;
+}
+
+#profile-pic {
+  width: 200px;
+  border-radius: 20px;
+  transition: transform 0.2s;
+}
+
+/* Curiosity text */
+.curiosity {
+  margin-top: 30px;
+  font-style: italic;
+  color: #38bdf8;
+}
